@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jane Yang｜前端工程師作品集 Frontend Developer Portfolio</title>
+  <meta name="description" content="Jane Yang 的作品集。以 Vue 3 / Nuxt 為主力的前端工程師，正往全端發展；收錄企業官網專案，以及自己寫 RESTful API、串接 PostgreSQL 與 LLM（RAG），並以 Docker 部署到 Google Cloud Run 的 Side Project。">
+  <meta name="keywords" content="前端工程師,Frontend Developer,全端,Full-stack,作品集,Portfolio,Vue,Vue 3,Nuxt,React,JavaScript,TypeScript,GSAP,Tailwind CSS,HTML,CSS,RWD,響應式網頁,RESTful API,PostgreSQL,Supabase,Firebase,Docker,RAG,LLM,Jane Yang">
+  <meta name="author" content="Jane Yang">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://jane-yang-dev.github.io/">
+
+  <!-- 社群分享（Facebook、LINE、Threads 等） -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jane-yang-dev.github.io/">
+  <meta property="og:site_name" content="Jane Yang">
+  <meta property="og:title" content="Jane Yang｜前端工程師作品集">
+  <meta property="og:description" content="以 Vue 3 / Nuxt 為主力的前端工程師，正往全端發展。歡迎查看我的 Side Project 與公司經手專案。">
+  <meta property="og:image" content="https://jane-yang-dev.github.io/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jane Yang 前端工程師作品集">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jane Yang｜前端工程師作品集">
+  <meta name="twitter:description" content="以 Vue 3 / Nuxt 為主力的前端工程師，正往全端發展。歡迎查看我的 Side Project 與公司經手專案。">
+  <meta name="twitter:image" content="https://jane-yang-dev.github.io/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="Jane Yang 前端工程師作品集">
+
+  <!-- 圖示與瀏覽器顏色 -->
+  <link rel="icon" href="images/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="theme-color" content="#F8F9F9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131719" media="(prefers-color-scheme: dark)">
+
+  <!-- Google Search Console 驗證：到 Search Console 取得 content 值後取消註解
+  <meta name="google-site-verification" content="貼上驗證碼">
+  -->
+
+  <link rel="preload" as="image" href="./images/banner.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <!-- 結構化資料：內容皆取自頁面本身，讓搜尋引擎理解「人物／作品」 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://jane-yang-dev.github.io/#profile",
+        "url": "https://jane-yang-dev.github.io/",
+        "name": "Jane Yang｜前端工程師作品集 Frontend Developer Portfolio",
+        "inLanguage": "zh-TW",
+        "dateModified": "2026-12-09",
+        "isPartOf": {
+          "@id": "https://jane-yang-dev.github.io/#website"
+        },
+        "mainEntity": {
+          "@id": "https://jane-yang-dev.github.io/#jane-yang"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://jane-yang-dev.github.io/images/og-image.jpg",
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://jane-yang-dev.github.io/#website",
+        "url": "https://jane-yang-dev.github.io/",
+        "name": "Jane Yang｜前端工程師作品集",
+        "description": "Jane Yang 的作品集。以 Vue 3 / Nuxt 為主力的前端工程師，正往全端發展；收錄企業官網專案，以及自己寫 RESTful API、串接 PostgreSQL 與 LLM（RAG），並以 Docker 部署到 Google Cloud Run 的 Side Project。",
+        "inLanguage": "zh-TW",
+        "publisher": {
+          "@id": "https://jane-yang-dev.github.io/#jane-yang"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://jane-yang-dev.github.io/#jane-yang",
+        "name": "Jane Yang",
+        "url": "https://jane-yang-dev.github.io/",
+        "jobTitle": "前端工程師",
+        "description": "嗨！我是 Jane，以前端為主力、正往全端發展的工程師。除了把設計稿做成網頁，也會自己寫 API、串接資料庫與 LLM。",
+        "email": "mailto:yangjane0407@gmail.com",
+        "sameAs": [
+          "https://github.com/janeyang0407"
+        ],
+        "knowsAbout": [
+          "HTML / CSS",
+          "JavaScript",
+          "TypeScript",
+          "Vue",
+          "Nuxt",
+          "React",
+          "Tailwind CSS",
+          "GSAP 動畫",
+          "RWD",
+          "RESTful API",
+          "PostgreSQL",
+          "Docker",
+          "RAG",
+          "LLM",
+          "AI輔助開發"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://jane-yang-dev.github.io/#side-project",
+        "name": "Side Project",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "DocuMind個人知識庫",
+              "url": "https://docu-mind-1047988821486.asia-east1.run.app/",
+              "description": "MCP API、Supabase、Google Gemini API、RAG、Docker、Google Cloud Run(Cloud Build:CI/CD)、RESTful API、AI輔助開發、Nuxt框架、RWD。",
+              "image": "https://jane-yang-dev.github.io/images/docu-mind.png",
+              "genre": "WEB",
+              "creator": {
+                "@id": "https://jane-yang-dev.github.io/#jane-yang"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "DL電影影集相關資訊平台",
+              "url": "https://drama-nuxt.vercel.app/",
+              "description": "Nuxt框架、串接API、多國語系、RWD。",
+              "image": "https://jane-yang-dev.github.io/images/drama.jpg",
+              "genre": "WEB",
+              "creator": {
+                "@id": "https://jane-yang-dev.github.io/#jane-yang"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "JF天然寵物零食",
+              "url": "https://vue-shop-lyart-ten.vercel.app/",
+              "description": "Vue3、Firebase應用、金流、第三方登入、RWD。",
+              "image": "https://jane-yang-dev.github.io/images/pet-food.jpg",
+              "genre": "WEB",
+              "creator": {
+                "@id": "https://jane-yang-dev.github.io/#jane-yang"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "Healthy body水果購物網",
+              "url": "https://react-shop-psi-five.vercel.app/",
+              "description": "React、Firebase應用、金流、第三方登入、RWD。",
+              "image": "https://jane-yang-dev.github.io/images/fruit.jpg",
+              "genre": "WEB",
+              "creator": {
+                "@id": "https://jane-yang-dev.github.io/#jane-yang"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "고기고기正宗韓國燒肉",
+              "url": "https://jane-yang-dev.github.io/bbq-static/",
+              "description": "一頁式網站、Bootstrap、RWD。",
+              "image": "https://jane-yang-dev.github.io/images/bbq.jpg",
+              "genre": "WEB",
+              "creator": {
+                "@id": "https://jane-yang-dev.github.io/#jane-yang"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://jane-yang-dev.github.io/#works",
+        "name": "公司經手專案",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "WebSite",
+              "name": "臺北市立萬芳醫院",
+              "url": "https://www.wanfang.gov.tw/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "WebSite",
+              "name": "三地開發地產股份有限公司",
+              "url": "https://www.sandirealestate.com.tw/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "WebSite",
+              "name": "裕隆汽車ESG",
+              "url": "http://ylesg.yulon-motor.com.tw"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "WebSite",
+              "name": "擷發科技股份有限公司",
+              "url": "https://www.micro-ip.com/zh-TW"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "WebSite",
+              "name": "基源貿易有限公司",
+              "url": "https://kigeng.com.tw"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "WebSite",
+              "name": "聚鼎科技股份有限公司",
+              "url": "https://www.pttc.com.tw/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "WebSite",
+              "name": "長華電材股份有限公司",
+              "url": "https://www.cwei.com.tw"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "WebSite",
+              "name": "浮現音樂",
+              "url": "https://www.emerge.com.tw/"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var d = document.documentElement; d.classList.add('js');
+      var t = null; try { t = localStorage.getItem('jy-theme'); } catch (e) { }
+      if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+      setTimeout(function () { d.classList.add('fallback'); }, 3500);
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #F8F9F9; --bg-2: #E8EDEF; --ink: #2E3336; --ink-2: #7C8388; --line: #DCE2E5;
+      --accent: #46606F; --accent-text: #46606F; --accent-soft: #DCE5EA; --on-accent: #FFFFFF;
+    }
+    [data-theme="dark"] {
+      --bg: #131719; --bg-2: #1B2124; --ink: #E6EAEC; --ink-2: #8E979C; --line: #29313A;
+      --accent: #7FA3B6; --accent-text: #9DBCCB; --accent-soft: rgba(127, 163, 182, .16); --on-accent: #131719;
+      color-scheme: dark;
+    }
+    :root {
+      --en: "Familjen Grotesk", "Noto Sans TC", sans-serif;
+      --tc: "Noto Sans TC", "Familjen Grotesk", sans-serif;
+      --out: cubic-bezier(.16, 1, .3, 1); --pad: clamp(20px, 5vw, 80px); --max: 1400px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    html.lenis, html.lenis body { height: auto; }
+    .lenis.lenis-smooth { scroll-behavior: auto !important; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--tc); font-size: 16px; line-height: 1.9; letter-spacing: .02em; -webkit-font-smoothing: antialiased; overflow-x: clip; transition: background-color .5s, color .5s; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--accent-text); outline-offset: 4px; }
+    ::selection { background: var(--accent); color: var(--on-accent); }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+    .en { font-family: var(--en); letter-spacing: -.01em; }
+    .ln { display: block; overflow: hidden; padding: 0 .08em .16em; margin: 0 -.08em -.16em; }
+    .ch { display: inline-block; will-change: transform; }
+
+    /* 圓形箭頭按鈕 */
+    .pill { display: inline-flex; align-items: center; gap: 16px; height: 60px; padding: 0 8px 0 28px; border-radius: 999px; font-weight: 700; font-size: 15px; letter-spacing: .08em; transition: background-color .4s, color .4s; }
+    .pill .ar { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; transition: transform .5s var(--out), background-color .4s, color .4s; }
+    .pill .ar svg { width: 14px; height: 14px; }
+    .pill-dark { background: var(--ink); color: var(--bg); }
+    .pill-dark .ar { background: var(--bg); color: var(--ink); }
+    .pill-dark:hover { background: var(--accent); color: var(--on-accent); }
+    .pill-line { border: 1px solid var(--ink); }
+    .pill-line .ar { background: var(--ink); color: var(--bg); }
+    .pill-line:hover { background: var(--ink); color: var(--bg); }
+    .pill-line:hover .ar { background: var(--accent); color: var(--on-accent); }
+    .pill:hover .ar { transform: rotate(-45deg); }
+
+    /* ---------- Header（浮動圓角列） ---------- */
+    .hdr { position: fixed; z-index: 60; top: 16px; left: 16px; right: 16px; transition: transform .6s var(--out); }
+    .hdr-in { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 64px; padding: 0 10px 0 26px; background: color-mix(in srgb, var(--bg) 92%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-radius: 999px; box-shadow: 0 6px 30px rgba(0, 0, 0, .06); }
+    .logo { font-family: var(--en); font-weight: 700; font-size: 21px; letter-spacing: -.02em; }
+    .logo i { font-style: normal; color: var(--accent-text); }
+    .nav { display: flex; gap: clamp(18px, 2.6vw, 40px); }
+    .nav a { position: relative; font-size: 14.5px; font-weight: 500; padding: 6px 0; }
+    .nav a::after { content: ""; position: absolute; left: 50%; bottom: -2px; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: var(--accent); transform: scale(0); transition: transform .35s var(--out); }
+    .nav a:hover::after, .nav a.is-active::after { transform: scale(1); }
+    .hdr-r { display: flex; align-items: center; gap: 8px; }
+    /* 深淺色切換：沿用 F 版的滑動開關 */
+    .theme-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
+    .tb-track { position: relative; width: 58px; height: 30px; border: 1px solid var(--line); border-radius: 999px; transition: border-color .3s; }
+    .tb-knob { position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: var(--bg); transition: transform .6s var(--out); }
+    .tb-knob svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+    .tb-knob .moon { display: none; }
+    [data-theme="dark"] .tb-knob { transform: translateX(28px) rotate(360deg); }
+    [data-theme="dark"] .tb-knob .moon { display: block; }
+    [data-theme="dark"] .tb-knob .sun { display: none; }
+    .theme-btn:focus-visible { outline: none; }
+    .theme-btn:focus-visible .tb-track { outline: 2px solid var(--accent); outline-offset: 3px; }
+    @media (hover: hover) and (min-width: 1200px) {
+      .theme-btn:hover .tb-track { border-color: var(--ink); }
+      .theme-btn:hover .tb-knob { transform: translateX(6px) rotate(90deg); }
+      [data-theme="dark"] .theme-btn:hover .tb-knob { transform: translateX(22px) rotate(270deg); }
+    }
+    .hdr-cta { height: 46px; padding: 0 22px; border-radius: 999px; background: var(--ink); color: var(--bg); display: inline-flex; align-items: center; font-size: 14px; font-weight: 700; letter-spacing: .06em; transition: background-color .35s, color .35s; }
+    .hdr-cta:hover { background: var(--accent); color: var(--on-accent); }
+    .menu-btn { display: none; width: 46px; height: 46px; border-radius: 50%; background: var(--ink); color: var(--bg); place-items: center; }
+    .menu-btn span { display: block; width: 16px; height: 1.5px; background: currentColor; box-shadow: 0 5px 0 currentColor, 0 -5px 0 currentColor; }
+    .mmenu { position: fixed; inset: 0; z-index: 80; background: var(--ink); color: var(--bg); padding: 110px var(--pad) 40px; display: flex; flex-direction: column; gap: 6px; clip-path: inset(0 0 100% 0); visibility: hidden; transition: clip-path .7s var(--out), visibility 0s .7s; }
+    .mmenu.is-open { clip-path: inset(0 0 0 0); visibility: visible; transition: clip-path .7s var(--out); }
+    .mmenu a { font-size: clamp(26px, 7vw, 40px); font-weight: 700; padding: 10px 0; border-bottom: 1px solid color-mix(in srgb, currentColor 16%, transparent); }
+    .mmenu a small { display: block; font-family: var(--en); font-size: 13px; font-weight: 500; opacity: .5; letter-spacing: .04em; }
+    .mmenu-close { position: absolute; top: 30px; right: var(--pad); width: 46px; height: 46px; border-radius: 50%; background: var(--bg); color: var(--ink); font-size: 18px; }
+
+    /* ---------- Hero ---------- */
+    .hero { position: relative; min-height: 100svh; padding: 112px 0 48px; display: flex; }
+    .hero-in { position: relative; flex: 1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto 1fr auto; gap: 0 24px; }
+    .hero-pic { grid-column: 6 / -1; grid-row: 1 / span 3; position: relative; border-radius: 28px; overflow: hidden; min-height: 560px; background: var(--bg-2); }
+    .hero-pic img { position: absolute; inset: -6% 0; width: 100%; height: 112%; object-fit: cover; object-position: 74% center; }
+    /* 封面照片：Émile Perron／StockSnap，CC0 授權 https://stocksnap.io/photo/laptop-computer-W0RUS6FWBJ */
+    .hero-pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(0, 0, 0, .35)); pointer-events: none; }
+    .vcopy { position: absolute; z-index: 2; top: 40px; right: 40px; margin: 0; writing-mode: vertical-rl; color: #fff; font-size: clamp(22px, 2.2vw, 32px); font-weight: 700; letter-spacing: .28em; line-height: 1.7; text-shadow: 0 2px 20px rgba(0, 0, 0, .25); }
+    .hero-meta { grid-column: 1 / span 5; grid-row: 1; display: flex; align-items: center; gap: 12px; margin: 8px 0 0; font-family: var(--en); font-size: 13px; font-weight: 500; letter-spacing: .14em; color: var(--ink-2); }
+    .hero-meta::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .hero-txt { grid-column: 1 / span 5; grid-row: 2; align-self: center; position: relative; z-index: 3; }
+    .h1 { margin: 0; font-family: var(--en); font-weight: 600; }
+    .h1 .pre { display: block; font-size: clamp(16px, 1.3vw, 19px); font-weight: 500; color: var(--ink-2); margin-bottom: 10px; letter-spacing: .04em; }
+    .h1 .big { display: block; font-size: clamp(64px, 9vw, 156px); line-height: .9; letter-spacing: -.045em; white-space: nowrap; }
+    .h1 .big + .big { margin-left: .42em; }
+    .typed { display: inline-flex; align-items: center; margin: 30px 0 14px; padding: 6px 18px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-text); font-weight: 700; font-size: clamp(15px, 1.3vw, 18px); letter-spacing: .1em; height: 2.6em; line-height: 1; white-space: nowrap; }
+    .caret { display: inline-block; width: 2px; height: 1em; margin-left: 4px; background: currentColor; animation: blink 1s step-end infinite; }
+    .hero-lead { margin: 0 0 30px; max-width: 22em; font-size: 15.5px; color: var(--ink-2); }
+    .hero-btns { grid-column: 1 / span 5; grid-row: 3; display: flex; flex-wrap: wrap; gap: 10px; align-self: end; }
+    .scroll { position: absolute; left: calc(var(--pad) * -.5); bottom: 0; display: none; }
+
+    /* ---------- 區塊共通 ---------- */
+    .sec { position: relative; padding: clamp(110px, 13vw, 200px) 0; overflow: clip; }
+    .bgword { position: absolute; z-index: 0; top: clamp(40px, 6vw, 90px); left: 0; white-space: nowrap; pointer-events: none; user-select: none; font-family: var(--en); font-weight: 700; font-size: clamp(120px, 21vw, 340px); line-height: .8; letter-spacing: -.05em; color: var(--bg-2); }
+    .tint .bgword { color: var(--bg); }
+    .head { position: relative; z-index: 1; margin-bottom: clamp(56px, 7vw, 100px); }
+    .head .en-lb { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-family: var(--en); font-size: 15px; font-weight: 600; color: var(--accent-text); letter-spacing: .04em; }
+    .head .en-lb::before { content: ""; width: 24px; height: 2px; background: var(--accent); }
+    .head h2 { margin: 0; font-size: clamp(34px, 4.4vw, 60px); font-weight: 900; line-height: 1.3; letter-spacing: .06em; }
+    .tint { background: var(--bg-2); }
+
+    /* ---------- About ---------- */
+    .about { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
+    .about-l { grid-column: 1 / span 5; }
+    .about-r { grid-column: 7 / span 6; }
+    .about-r .p1 { margin: 0 0 26px; font-size: clamp(18px, 1.55vw, 22px); font-weight: 700; line-height: 2.1; letter-spacing: .04em; }
+    .about-r .p2 { margin: 0; color: var(--ink-2); line-height: 2.2; }
+    .about-r p, .hero-lead { text-wrap: pretty; }
+    .skills-lb { margin: clamp(80px, 9vw, 130px) 0 22px; font-family: var(--en); font-size: 15px; font-weight: 600; color: var(--ink-2); display: flex; align-items: center; gap: 14px; }
+    .skills-lb::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+    .skills { position: relative; z-index: 1; list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .1em .5em; font-family: var(--en); font-size: clamp(34px, 5.4vw, 88px); font-weight: 600; line-height: 1.12; letter-spacing: -.035em; }
+    .skills li { transition: color .3s; }
+    .skills li:not(:last-child)::after { content: "/"; margin-left: .5em; color: var(--line); font-weight: 400; }
+    .skills li:hover { color: var(--accent-text); }
+
+    /* ---------- Works ---------- */
+    .works { position: relative; z-index: 1; list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+    .wk { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 64px; gap: 28px; align-items: center; padding: clamp(26px, 3vw, 40px) 0; border-bottom: 1px solid var(--line); overflow: hidden; isolation: isolate; }
+    .wk::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--bg-2); transform: scaleY(0); transform-origin: bottom; transition: transform .55s var(--out); }
+    .wk:hover::before { transform: scaleY(1); transform-origin: top; }
+    .wk-t { margin: 0; font-size: clamp(20px, 2.3vw, 32px); font-weight: 700; line-height: 1.45; letter-spacing: .05em; }
+    .wk-tt { display: block; transition: transform .55s var(--out); }
+    .wk:hover .wk-tt { transform: translateX(14px); }
+    .wk-dm { display: block; margin-top: 2px; font-family: var(--en); font-size: 13.5px; font-weight: 500; letter-spacing: .02em; color: var(--ink-2); }
+    .wk .ar { width: 64px; height: 64px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; transition: background-color .4s, border-color .4s, color .4s, transform .6s var(--out); }
+    .wk .ar svg { width: 16px; height: 16px; }
+    .wk:hover .ar { background: var(--accent); border-color: var(--accent); color: var(--on-accent); transform: rotate(-45deg); }
+
+    /* ---------- Side Project：錯落排列，捲到時由下往上展開 ---------- */
+    .stage { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: clamp(80px, 9vw, 140px); align-items: start; }
+    .pj-img { display: block; position: relative; overflow: hidden; border-radius: 18px; background: var(--bg); cursor: none; }
+    .pj-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 1.2s var(--out); }
+    .pj:hover .pj-img img { transform: scale(1.04); }
+    .pj-cap { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 18px; }
+    .pj-cap h3 { margin: 0; font-size: clamp(18px, 1.6vw, 22px); font-weight: 700; line-height: 1.45; letter-spacing: .04em; }
+    .pj-cap h3 a { text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .5s var(--out); }
+    .pj-cap h3 a:hover { background-size: 100% 1px; }
+    .pj-tag { flex-shrink: 0; padding: 3px 12px; border-radius: 999px; border: 1px solid var(--line); font-family: var(--en); font-size: 12px; font-weight: 600; letter-spacing: .08em; color: var(--ink-2); }
+    .pj-d { margin: 6px 0 0; max-width: 40em; font-size: 14px; line-height: 1.9; color: var(--ink-2); }
+    /* 跟著游標的 VIEW 圓 */
+    .cursor { position: fixed; left: 0; top: 0; z-index: 70; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font-family: var(--en); font-size: 14px; font-weight: 600; letter-spacing: .1em; pointer-events: none; transform: scale(0); transition: transform .45s var(--out); }
+    .cursor.on { transform: scale(1); }
+    @media (hover: none) { .cursor { display: none; } .pj-img { cursor: pointer; } }
+
+    /* ---------- Contact ---------- */
+    .contact { padding: 0 16px 16px; }
+    .ct-box { position: relative; overflow: hidden; border-radius: 32px; background: var(--ink); color: var(--bg); padding: clamp(80px, 10vw, 150px) var(--pad) clamp(40px, 5vw, 64px); }
+    .ring { position: absolute; border-radius: 50%; border: 1px solid color-mix(in srgb, currentColor 14%, transparent); pointer-events: none; }
+    .ring.r1 { width: 70vw; aspect-ratio: 1; right: -10vw; top: -30vw; }
+    .ring.r2 { width: 46vw; aspect-ratio: 1; right: 2vw; top: -18vw; border-color: color-mix(in srgb, var(--accent) 60%, transparent); }
+    /* 行星：球沿著圓環公轉，內圈轉得比外圈快 */
+    .orbit { position: absolute; inset: 0; border-radius: 50%; animation: var(--orbit) var(--t) linear infinite; animation-delay: var(--delay); }
+    .ct-box.is-off .orbit { animation-play-state: paused; }
+    /* 圓環只露出左下段弧線：在看得到的弧上慢慢走（約 3/4 的時間），轉到畫面外那段就快速通過 */
+    @keyframes orbitOuter { 0% { transform: rotate(135deg); } 75% { transform: rotate(280deg); } 100% { transform: rotate(495deg); } }
+    @keyframes orbitInner { 0% { transform: rotate(80deg); } 80% { transform: rotate(280deg); } 100% { transform: rotate(440deg); } }
+    /* 球固定在圓環頂端、隨 .orbit 旋轉；平面純色，不加漸層與陰影 */
+    .ball { position: absolute; left: 50%; top: 0; width: var(--d); height: var(--d); margin: calc(var(--d) / -2) 0 0 calc(var(--d) / -2); border-radius: 50%; background: var(--c); }
+    .r1 { --orbit: orbitOuter; --t: 30s; --delay: -8s; }
+    .r2 { --orbit: orbitInner; --t: 16s; --delay: -4s; }
+    .r1 .ball { --d: clamp(20px, 2vw, 30px); --c: #C9D4DA; }
+    .r2 .ball { --d: clamp(12px, 1.2vw, 18px); --c: #7FA3B6; }
+    .ct-in { position: relative; max-width: var(--max); margin: 0 auto; }
+    .ct-in .en-lb { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-family: var(--en); font-size: 15px; font-weight: 600; color: var(--accent); }
+    .ct-in .en-lb { color: #A9BFCB; }
+    [data-theme="dark"] .ct-box { background: var(--bg-2); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+    [data-theme="dark"] .ct-in .en-lb { color: var(--accent-text); }
+    .ct-in .en-lb::before { content: ""; width: 24px; height: 2px; background: currentColor; }
+    .ct-in h2 { margin: 0 0 18px; font-size: clamp(34px, 4.4vw, 60px); font-weight: 900; letter-spacing: .06em; line-height: 1.3; }
+    .ct-in p { margin: 0 0 clamp(48px, 6vw, 80px); font-size: 16.5px; opacity: .7; }
+    .mail { display: inline-flex; align-items: center; gap: clamp(16px, 2vw, 32px); max-width: 100%; }
+    .mail .addr { min-width: 0; font-family: var(--en); font-size: clamp(26px, 5.6vw, 92px); font-weight: 600; letter-spacing: -.035em; line-height: 1; overflow-wrap: anywhere; background: linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat; padding-bottom: .1em; transition: background-size .7s var(--out); }
+    .mail:hover .addr { background-size: 100% 2px; }
+    .mail .ar { flex-shrink: 0; width: clamp(56px, 6vw, 96px); aspect-ratio: 1; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; transition: transform .6s var(--out); }
+    .mail .ar svg { width: 30%; height: 30%; }
+    .mail:hover .ar { transform: rotate(-45deg) scale(1.05); }
+    /* 點信箱時順便複製；高度先保留，提示出現時版面不會跳動 */
+    .mail-tip { min-height: 1.7em; line-height: 1.7; margin-top: 16px; font-size: 14.5px; font-weight: 500; letter-spacing: .04em; color: #A9BFCB; opacity: 0; transform: translateY(6px); transition: opacity .4s, transform .5s var(--out); }
+    [data-theme="dark"] .mail-tip { color: var(--accent-text); }
+    .mail-tip.on { opacity: 1; transform: none; }
+    .ft { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-top: clamp(100px, 12vw, 180px); padding-top: 24px; border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent); font-family: var(--en); font-size: 13px; opacity: .75; }
+    .ft button { display: inline-flex; align-items: center; gap: 8px; }
+    .ft button:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+
+
+    /* ---------- 進場前的初始狀態（有 GSAP 才隱藏；失敗時自動顯示） ---------- */
+    .js:not(.fallback) [data-intro] { visibility: hidden; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    /* ---------- RWD ---------- */
+    @media (max-width: 1080px) {
+      .nav { display: none; }
+      .menu-btn { display: grid; }
+      .hdr-cta { display: none; }
+    }
+    @media (max-width: 900px) {
+      .hero { padding-top: 100px; }
+      .hero-in { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 0; }
+      .hero-meta, .hero-txt, .hero-btns, .hero-pic { grid-column: 1; grid-row: auto; }
+      .hero-txt { margin: 28px 0 0; }
+      .hero-pic { min-height: 0; aspect-ratio: 4 / 5; margin-top: 36px; order: 4; border-radius: 22px; }
+      .h1 .big { font-size: 19vw; }
+      .vcopy { top: 24px; right: 22px; font-size: 20px; }
+      .about-l, .about-r { grid-column: 1 / -1; }
+      .wk { grid-template-columns: minmax(0, 1fr) 52px; gap: 14px 18px; }
+      .wk .ar { width: 52px; height: 52px; }
+      .stage { grid-template-columns: minmax(0, 1fr); }
+      .pj { grid-column: 1 !important; margin-top: 0 !important; }
+      .pj:nth-child(even) { width: 84%; justify-self: end; }
+      .pj-img { border-radius: 12px; }
+      .mail .addr { font-size: 22px; }
+      .contact { padding: 0 10px 10px; }
+      .ct-box { border-radius: 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="header-wrap" class="hdr">
+    <header class="hdr-in">
+      <a href="#hero" id="logo-btn" class="logo" aria-label="Jane Yang 回到首頁">Jane<i>.</i></a>
+      <nav class="nav" aria-label="主要選單">
+        <a href="#about" data-go="about">自我介紹</a>
+        <a href="#gallery" data-go="gallery">Side Project</a>
+        <a href="#works" data-go="works">公司經手專案</a>
+      </nav>
+      <div class="hdr-r">
+        <button id="theme-btn" class="theme-btn" type="button" aria-label="切換深淺色"><span class="tb-track" aria-hidden="true"><span class="tb-knob"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4" /></svg><svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg></span></span></button>
+        <a class="hdr-cta" href="#contact" data-go="contact">聯絡我</a>
+        <button id="hamburger-btn" class="menu-btn" aria-label="開啟選單" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+      </div>
+    </header>
+  </div>
+
+  <div id="mobile-menu" class="mmenu" aria-label="選單">
+    <button id="mobile-menu-close" class="mmenu-close" aria-label="關閉選單">✕</button>
+    <a href="#about" data-go="about"><small>About</small>自我介紹</a>
+    <a href="#gallery" data-go="gallery"><small>Projects</small>Side Project</a>
+    <a href="#works" data-go="works"><small>Works</small>公司經手專案</a>
+    <a href="#contact" data-go="contact"><small>Contact</small>聯絡我</a>
+  </div>
+
+  <main>
+    <section id="hero" class="hero" data-screen-label="封面">
+      <div class="wrap hero-in">
+        <p class="hero-meta" data-intro>PORTFOLIO — 2026</p>
+        <div class="hero-txt">
+          <h1 class="h1">
+            <span class="big" data-split data-intro>Jane</span>
+            <span class="big" data-split data-intro>Yang</span>
+          </h1>
+          <p class="typed" data-intro><span id="typed-text" data-phrases='["前端工程師","Vue 3 / Nuxt","RESTful API","PostgreSQL","LLM × RAG"]'>前端工程師</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero-lead" data-intro>嗨！我是 Jane，以前端為主力、正往全端發展的工程師。除了把設計稿做成網頁，也會自己寫 API、串接資料庫與 LLM。</p>
+        </div>
+        <div class="hero-btns" data-intro>
+          <a class="pill pill-dark" href="#gallery" data-go="gallery">看作品<span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v12M3 9l5 5 5-5" /></svg></span></a>
+          <a class="pill pill-line" href="#contact" data-go="contact">聯絡我<span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span></a>
+        </div>
+        <div class="hero-pic" data-intro>
+          <img width="2000" height="1125" id="hero-img" src="./images/banner.jpg" alt="桌上開著程式碼編輯器的筆電" fetchpriority="high">
+          <p class="vcopy" aria-hidden="true">從畫面，<br>一路寫到資料庫。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="sec" data-screen-label="自我介紹">
+      <span class="bgword" aria-hidden="true" data-drift>About me</span>
+      <div class="wrap">
+        <div class="about">
+          <div class="about-l">
+            <div class="head">
+              <p class="en-lb">Who am I</p>
+              <h2 data-split-rv>自我介紹</h2>
+            </div>
+          </div>
+          <div class="about-r">
+            <p class="p1" data-rv>我是 Jane Yang，一位從 Vue 3 / Nuxt 前端視角出發、具備系統全端開發能力的工程師。早期專注於打造高質感、重互動的企業官網；現階段主力投入高複雜度的商業系統開發（PMS 旅宿系統）與企業內部營運平台建置。從前端 UI 互動、API 串接，到後端資料庫關聯設計與 ORM 商業邏輯整合，我能以全端思維打通前後端資料流，為團隊打造高效、可擴充的數位工具。
+</p>
+            <p class="p2" data-rv>工作之餘，我透過個人 Side Project 持續深化全端架構與雲端部署實戰，從系統規劃、資料庫設計到上線維運皆獨立完成。代表作 DocuMind 個人知識庫以 Nuxt 建構前端並開發 RESTful API，採用 Supabase（PostgreSQL） 管理資料，並整合 Gemini API 實現 RAG 檢索功能；基礎設施則透過 Docker 容器化，結合 Cloud Build 與 Cloud Run 打造 CI/CD 自動化部署流程。此外，為了進一步拓展後端技術廣度，我目前也正自主開發另一個全端個人專案，嘗試以 C# 撰寫後端 API，並挑戰在單一專案中同時整合 PostgreSQL 與 MySQL 雙資料庫架構，前端同樣搭配 Nuxt 實作。由於現職的商業系統無法公開展示，若想進一步了解我在大型業務系統中的開發細節，歡迎隨時來信交流。</p>
+          </div>
+        </div>
+        <p class="skills-lb">My skills</p>
+        <ul class="skills" id="skills">
+          <li>HTML / CSS</li><li>JavaScript</li><li>TypeScript</li><li>Vue</li><li>Nuxt</li><li>React</li><li>Tailwind CSS</li><li>GSAP 動畫</li><li>RWD</li><li>RESTful API</li><li>PostgreSQL</li><li>Docker</li><li>LLM × RAG</li><li>AI輔助開發</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gallery" class="sec tint" data-screen-label="Side Project">
+      <span class="bgword" aria-hidden="true" data-drift>Side Project</span>
+      <div class="wrap">
+        <div class="head">
+          <p class="en-lb">Personal works</p>
+          <h2 data-split-rv>Side Project</h2>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="stage">
+          <article class="pj" style="grid-column:1 / span 8;margin-top:0">
+            <a class="pj-img" href="https://docu-mind-1047988821486.asia-east1.run.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-view style="aspect-ratio:16 / 10"><img width="1486" height="945" src="./images/docu-mind.png" alt="DocuMind個人知識庫" loading="lazy"></a>
+            <div class="pj-cap"><h3><a href="https://docu-mind-1047988821486.asia-east1.run.app/" target="_blank" rel="noopener">DocuMind個人知識庫</a></h3><span class="pj-tag">WEB</span></div>
+            <p class="pj-d">MCP API、Supabase、Google Gemini API、RAG、Docker、Google Cloud Run(Cloud Build:CI/CD)、RESTful API、AI輔助開發、Nuxt框架、RWD。</p>
+          </article>
+          <article class="pj" style="grid-column:9 / span 4;margin-top:clamp(80px, 12vw, 200px)">
+            <a class="pj-img" href="https://drama-nuxt.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-view style="aspect-ratio:1 / 1"><img width="1280" height="800" src="./images/drama.jpg" alt="DL電影影集相關資訊平台" loading="lazy"></a>
+            <div class="pj-cap"><h3><a href="https://drama-nuxt.vercel.app/" target="_blank" rel="noopener">DL電影影集相關資訊平台</a></h3><span class="pj-tag">WEB</span></div>
+            <p class="pj-d">Nuxt框架、串接API、多國語系、RWD。</p>
+          </article>
+          <article class="pj" style="grid-column:2 / span 5;margin-top:0">
+            <a class="pj-img" href="https://vue-shop-lyart-ten.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-view style="aspect-ratio:4 / 3"><img width="1280" height="800" src="./images/pet-food.jpg" alt="JF天然寵物零食" loading="lazy"></a>
+            <div class="pj-cap"><h3><a href="https://vue-shop-lyart-ten.vercel.app/" target="_blank" rel="noopener">JF天然寵物零食</a></h3><span class="pj-tag">WEB</span></div>
+            <p class="pj-d">Vue3、Firebase應用、金流、第三方登入、RWD。</p>
+          </article>
+          <article class="pj" style="grid-column:7 / span 6;margin-top:clamp(-60px, -6vw, 0px)">
+            <a class="pj-img" href="https://react-shop-psi-five.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-view style="aspect-ratio:16 / 10"><img width="1280" height="800" src="./images/fruit.jpg" alt="Healthy body水果購物網" loading="lazy"></a>
+            <div class="pj-cap"><h3><a href="https://react-shop-psi-five.vercel.app/" target="_blank" rel="noopener">Healthy body水果購物網</a></h3><span class="pj-tag">WEB</span></div>
+            <p class="pj-d">React、Firebase應用、金流、第三方登入、RWD。</p>
+          </article>
+          <article class="pj" style="grid-column:4 / span 6;margin-top:0">
+            <a class="pj-img" href="https://jane-yang-dev.github.io/bbq-static/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-view style="aspect-ratio:16 / 9"><img width="1280" height="800" src="./images/bbq.jpg" alt="고기고기正宗韓國燒肉" loading="lazy"></a>
+            <div class="pj-cap"><h3><a href="https://jane-yang-dev.github.io/bbq-static/" target="_blank" rel="noopener">고기고기正宗韓國燒肉</a></h3><span class="pj-tag">WEB</span></div>
+            <p class="pj-d">一頁式網站、Bootstrap、RWD。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="sec" data-screen-label="公司經手專案">
+      <span class="bgword" aria-hidden="true" data-drift>Works</span>
+      <div class="wrap">
+        <div class="head">
+          <p class="en-lb">Selected projects</p>
+          <h2 data-split-rv>公司經手專案</h2>
+        </div>
+        <ul class="works">
+          <li data-rv><a class="wk" href="https://www.wanfang.gov.tw/" target="_blank" rel="noopener"><span class="wk-tt"><h3 class="wk-t">臺北市立萬芳醫院</h3><small class="wk-dm">wanfang.gov.tw</small></span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span></a></li>
+          <li data-rv><a class="wk" href="https://www.sandirealestate.com.tw/" target="_blank" rel="noopener"><span class="wk-tt"><h3 class="wk-t">三地開發地產股份有限公司</h3><small class="wk-dm">sandirealestate.com.tw</small></span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span></a></li>
+          <li data-rv><a class="wk" href="http://ylesg.yulon-motor.com.tw" target="_blank" rel="noopener"><span class="wk-tt"><h3 class="wk-t">裕隆汽車ESG</h3><small class="wk-dm">ylesg.yulon-motor.com.tw</small></span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span></a></li>
+          <li data-rv><a class="wk" href="https://www.micro-ip.com/zh-TW" target="_blank" rel="noopener"><span class="wk-tt"><h3 class="wk-t">擷發科技股份有限公司</h3><small class="wk-dm">micro-ip.com</small></span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span></a></li>
+          <li data-rv><a class="wk" href="https://kigeng.com.tw" target="_blank" rel="noopener"><span class="wk-tt"><h3 class="wk-t">基源貿易有限公司</h3><small class="wk-dm">kigeng.com.tw</small></span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span></a></li>
+          <li data-rv><a class="wk" href="https://www.pttc.com.tw/" target="_blank" rel="noopener"><span class="wk-tt"><h3 class="wk-t">聚鼎科技股份有限公司</h3><small class="wk-dm">pttc.com.tw</small></span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span></a></li>
+          <li data-rv><a class="wk" href="https://www.cwei.com.tw" target="_blank" rel="noopener"><span class="wk-tt"><h3 class="wk-t">長華電材股份有限公司</h3><small class="wk-dm">cwei.com.tw</small></span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span></a></li>
+          <li data-rv><a class="wk" href="https://www.emerge.com.tw/" target="_blank" rel="noopener"><span class="wk-tt"><h3 class="wk-t">浮現音樂</h3><small class="wk-dm">emerge.com.tw</small></span><span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" data-screen-label="聯絡我">
+      <div class="ct-box">
+        <span class="ring r1" aria-hidden="true" data-ring><span class="orbit"><span class="ball"></span></span></span>
+        <span class="ring r2" aria-hidden="true" data-ring><span class="orbit"><span class="ball"></span></span></span>
+        <div class="ct-in">
+          <p class="en-lb">Get in touch</p>
+          <h2 data-split-rv>聯絡我</h2>
+          <p>歡迎聯繫未來種種的發展與可能性!</p>
+          <a class="mail" href="mailto:yangjane0407@gmail.com">
+            <span class="addr">yangjane0407@gmail.com</span>
+            <span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h12M9 3l5 5-5 5" /></svg></span>
+          </a>
+          <div class="mail-tip" id="mail-tip" role="status" aria-live="polite"></div>
+          <footer class="ft">
+            <span>© 2026 Jane Yang. All Rights Reserved.</span>
+            <button id="back-to-top" aria-label="回到頂部">Back to top <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 14V2M3 7l5-5 5 5" /></svg></button>
+          </footer>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="cursor" id="cursor" aria-hidden="true">VIEW</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script>
+    (function () {
+      var d = document.documentElement, $ = function (s, c) { return (c || document).querySelector(s); }, $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+      var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var hasG = !!(window.gsap && window.ScrollTrigger);
+
+      // 深淺色
+      function setTheme(t) { d.setAttribute('data-theme', t); try { localStorage.setItem('jy-theme', t); } catch (e) { } $('#theme-btn').setAttribute('aria-label', t === 'dark' ? '切換成淺色' : '切換成深色'); }
+      setTheme(d.getAttribute('data-theme'));
+      $('#theme-btn').addEventListener('click', function () { setTheme(d.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'); });
+
+      // 平滑捲動
+      var lenis = null;
+      if (window.Lenis && !reduce) {
+        lenis = new Lenis({ lerp: .1 });
+        if (hasG) { lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(function (t) { lenis.raf(t * 1000); }); gsap.ticker.lagSmoothing(0); }
+        else { (function raf(t) { lenis.raf(t); requestAnimationFrame(raf); })(0); }
+      }
+      function go(target) {
+        var el = target === 'top' ? 0 : document.getElementById(target); if (el === null) return;
+        if (lenis) lenis.scrollTo(el, { offset: 0, duration: 1.4 });
+        else if (el === 0) window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        else el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+      }
+
+      // 選單
+      var menu = $('#mobile-menu'), hb = $('#hamburger-btn');
+      function setMenu(open) { menu.classList.toggle('is-open', open); hb.setAttribute('aria-expanded', open ? 'true' : 'false'); if (lenis) open ? lenis.stop() : lenis.start(); }
+      hb.addEventListener('click', function () { setMenu(true); });
+      $('#mobile-menu-close').addEventListener('click', function () { setMenu(false); hb.focus(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('is-open')) { setMenu(false); hb.focus(); } });
+      $$('[data-go]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); setMenu(false); go(a.getAttribute('data-go')); }); });
+      $('#logo-btn').addEventListener('click', function (e) { e.preventDefault(); go('top'); });
+      $('#back-to-top').addEventListener('click', function () { go('top'); });
+
+      // 點信箱：照常開啟郵件程式，同時複製信箱（電腦沒設定郵件程式時，訪客還能直接貼上）
+      (function () {
+        var a = $('.mail'), tip = $('#mail-tip'), timer; if (!a || !tip) return;
+        var addr = a.getAttribute('href').replace(/^mailto:/, '');
+        function show(msg) { tip.textContent = msg; tip.classList.add('on'); clearTimeout(timer); timer = setTimeout(function () { tip.classList.remove('on'); }, 3200); }
+        function fallback() {
+          var t = document.createElement('textarea'); t.value = addr; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;opacity:0;pointer-events:none';
+          document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) { } document.body.removeChild(t); return ok;
+        }
+        a.addEventListener('click', function () {
+          var settled = false;
+          var done = function () { if (settled) return; settled = true; show('已複製信箱，也可以直接貼上寄信'); };
+          var fail = function () { if (settled) return; settled = true; show('信箱：' + addr); };
+          if (navigator.clipboard && window.isSecureContext) {
+            setTimeout(fail, 1200); // 瀏覽器遲遲沒回應時，至少把信箱顯示出來
+            navigator.clipboard.writeText(addr).then(done, function () { fallback() ? done() : fail(); });
+          } else { fallback() ? done() : fail(); }
+        });
+      })();
+
+      // 目前所在區塊（選單標示）
+      if ('IntersectionObserver' in window) {
+        var navs = $$('.nav a, .hdr-cta');
+        var so = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) navs.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('data-go') === en.target.id); }); }); }, { rootMargin: '-45% 0px -50% 0px' });
+        ['hero', 'about', 'gallery', 'works', 'contact'].forEach(function (id) { so.observe(document.getElementById(id)); });
+      }
+
+      // 打字效果
+      var te = $('#typed-text'), ph = [];
+      try { ph = JSON.parse(te.getAttribute('data-phrases')) || []; } catch (e) { }
+      if (ph.length && !reduce) {
+        var i = 0, j = ph[0].length, del = true;
+        setTimeout(function step() {
+          if (del) { j--; te.textContent = ph[i].slice(0, j); if (j <= 0) { del = false; i = (i + 1) % ph.length; } setTimeout(step, 55); }
+          else { j++; te.textContent = ph[i].slice(0, j); if (j >= ph[i].length) { del = true; setTimeout(step, 2000); } else setTimeout(step, 110); }
+        }, 2800);
+      }
+
+      // 聯絡區行星：捲離畫面時暫停公轉
+      (function () {
+        var box = $('.ct-box'); if (!box || !('IntersectionObserver' in window)) return;
+        new IntersectionObserver(function (es) { box.classList.toggle('is-off', !es[0].isIntersecting); }).observe(box);
+      })();
+
+      // 跟著游標的 VIEW 圓（只在有滑鼠的裝置）
+      var cur = $('#cursor');
+      if (cur && window.matchMedia('(hover: hover)').matches) {
+        var px = 0, py = 0, cx = 0, cy = 0;
+        window.addEventListener('pointermove', function (e) { px = e.clientX; py = e.clientY; }, { passive: true });
+        (function loop() { cx += (px - cx) * .2; cy += (py - cy) * .2; cur.style.left = cx + 'px'; cur.style.top = cy + 'px'; requestAnimationFrame(loop); })();
+        $$('[data-view]').forEach(function (el) { el.addEventListener('pointerenter', function () { cur.classList.add('on'); }); el.addEventListener('pointerleave', function () { cur.classList.remove('on'); }); });
+      }
+
+      // 沒有 GSAP 或偏好減少動態：直接顯示
+      if (!hasG || reduce) { d.classList.add('fallback'); return; }
+      gsap.registerPlugin(ScrollTrigger);
+
+      // 拆字
+      function split(el) {
+        var txt = el.textContent; el.setAttribute('aria-label', txt); el.textContent = '';
+        var ln = document.createElement('span'); ln.className = 'ln'; ln.setAttribute('aria-hidden', 'true');
+        Array.from(txt).forEach(function (c) { var s = document.createElement('span'); s.className = 'ch'; s.textContent = c === ' ' ? ' ' : c; ln.appendChild(s); });
+        el.appendChild(ln); return $$('.ch', el);
+      }
+
+      // 1) 開場：照片從中間展開、名字逐字上升
+      var heroChars = []; $$('[data-split]').forEach(function (el) { heroChars = heroChars.concat(split(el)); });
+      gsap.set('[data-intro]', { visibility: 'visible' });
+      var tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
+      tl.from('.hero-pic', { clipPath: 'inset(18% 22% 18% 22% round 28px)', duration: 1.8, ease: 'expo.inOut' })
+        .from('#hero-img', { scale: 1.35, duration: 2.2, ease: 'expo.out' }, '<.2')
+        .from(heroChars, { yPercent: 110, duration: 1.3, stagger: .05 }, '-=1.6')
+        .from('.hero-meta, .h1 .pre', { y: 20, opacity: 0, duration: 1, stagger: .08 }, '<.1')
+        .from('.typed, .hero-lead, .hero-btns', { y: 24, opacity: 0, duration: 1.1, stagger: .1 }, '-=.9')
+        .from('.vcopy', { opacity: 0, y: 30, duration: 1.4 }, '-=1');
+
+      // 2) 主視覺照片隨捲動視差
+      gsap.to('#hero-img', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+
+      // 3) 背景大字隨捲動橫移
+      $$('[data-drift]').forEach(function (el) { gsap.fromTo(el, { xPercent: 6 }, { xPercent: -18, ease: 'none', scrollTrigger: { trigger: el.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } }); });
+
+      // 4) 區塊標題逐字、段落淡入
+      $$('[data-split-rv]').forEach(function (el) { gsap.from(split(el), { yPercent: 110, duration: 1.1, ease: 'expo.out', stagger: .06, scrollTrigger: { trigger: el, start: 'top 85%' } }); });
+      $$('[data-rv]').forEach(function (el) { gsap.from(el, { y: 40, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 88%' } }); });
+
+      // 5) 技能字隨捲動逐一亮起
+      gsap.fromTo('#skills li', { opacity: .14 }, { opacity: 1, stagger: .3, ease: 'none', scrollTrigger: { trigger: '#skills', start: 'top 80%', end: 'bottom 45%', scrub: true } });
+
+      // 6) Side Project：作品圖捲到時由下往上展開
+      $$('.pj-img').forEach(function (el) { gsap.from(el, { clipPath: 'inset(100% 0 0 0 round 18px)', duration: 1.4, ease: 'expo.inOut', scrollTrigger: { trigger: el, start: 'top 88%' } }); });
+      $$('.pj-cap, .pj-d').forEach(function (el) { gsap.from(el, { y: 24, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 94%' } }); });
+
+      // 7) 聯絡區圓環
+      gsap.from('[data-ring]', { scale: .6, opacity: 0, duration: 2, ease: 'expo.out', stagger: .15, scrollTrigger: { trigger: '.ct-box', start: 'top 75%' } });
+
+      window.addEventListener('load', function () { ScrollTrigger.refresh(); });
+    })();
+  </script>
+</body>
+
+</html>
